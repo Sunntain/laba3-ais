@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/reset.css">
+	<link rel="stylesheet" href="css/normalize.css">
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+		const backToTop = document.getElementById("btt");
+ 
+        // Показать/скрыть кнопку при прокрутке страницы
+        window.addEventListener("scroll", function () {
+        if (window.pageYOffset &gt; 300) {
+           backToTop.style.display = "block";
+      } else {
+           backToTop.style.display = "none";
+      }
+      });
+ 
+      // Плавная прокрутка при клике на кнопку
+      backToTop.addEventListener("click", function (event) {
+        event.preventDefault();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+	</script>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Женское</title>
+</head>
+
+<body>
+	<header class="header">
+	  <div class="logo"><a class="ms" href="index.html"><img src="images/МЕСТО-ПНГ.png" height="50" alt=""></a></div>
+	<ul class="menu">
+	  <li><a class="ms" href="index.html">Главная</a></li>
+	  <li><a class="ms" href="mastera.html">Мастера</a></li>
+	  <li><a class="ms" href="katalogi.html">Каталоги</a></li>
+	  <li><a class="ms" href="">Корзина</a></li>
+	</ul>
+	</header>
+	
+	<div class="k1">
+        <h2 class="h22"><strong>Женская одежда</strong></h2>
+		
+		<hr class="hr2">
+		
+		<form action="/submit" method="post" class="form1"> 
+        <input name="poisk" placeholder="Поиск по товарам" class="pole">
+		<img src="images/451-4517666_980-x-980-4-magnifying-lense-icon-png.png" height="30" class="lupa" alt="">
+		</form>
+			
+		<div class="kv">
+		<a href="tovar.html" class="meow"><figure><img src="images/c33c6012e0c7ccf6d2f01b4f3f985745.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Вечернее платье<br>от 5000 руб.</figcaption></figure></a>
+		<a href="tovar.html" class="meow"><figure><img src="images/f1d79d908ed2e7c08dbe14dac2c4b336.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Платье на молнии<br>от 4500 руб.</figcaption></figure></a>
+		<a href="tovar.html" class="meow"><figure><img src="images/74c0384f0d121880b69f2ff95a76f9d8.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Вечернее платье<br>от 5000 руб.</figcaption></figure></a>
+		<a href="tovar.html" class="meow"><figure><img src="images/50c66ba05aa462129c098b3cbd786f2e.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Топ с переплетением<br>от 1500 руб.</figcaption></figure></a>
+		<a href="tovar.html" class="meow"><figure><img src="images/f0da0f3c9ddff1aa8c65f657072eaadc.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Топ с вырезом<br>от 1500 руб.</figcaption></figure></a>
+		<a href="tovar.html" class="meow"><figure><img src="images/e2a710f8b2a0a8d73a735b4be5b473ca.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Повседневное платье<br>от 3000 руб.</figcaption></figure></a>
+		<a href="tovar.html" class="meow"><figure><img src="images/2ed901d752c52c423a54ddca4854aa99.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Бюстгалтер браллет<br>от 1500 руб.</figcaption></figure></a>
+		<a href="tovar.html" class="meow"><figure><img src="images/bc4ff3249dbe3a2fe7fd55a87bf8b199.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Спортивный костюм<br>от 5000 руб.</figcaption></figure></a>
+		<a href="tovar.html" class="meow"><figure><img src="images/6dbf58a308decd92c073cfb5f47a850a.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Брюки<br>от 3000 руб.</figcaption></figure></a>
+		<a href="tovar.html" class="meow"><figure><img src="images/c442ba5445fd34593a2cae7052b46fb9.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Платье летнее<br>от 2500 руб.</figcaption></figure></a>
+		<a href="tovar.html" class="meow"><figure><img src="images/887911a069967b190096a6b9c0b842d1.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Шорты классические<br>от 2000 руб.</figcaption></figure></a>
+		<a href="tovar.html" class="meow"><figure><img src="images/de5ad4ffff9b2fbe06cc031b101de565.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Трусы хипстеры<br>от 1000 руб.</figcaption></figure></a>
+		<a href="tovar.html" class="meow"><figure><img src="images/01c3b139dd6df75a40a4d37455ee740e.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Ночная сорочка<br>от 2000 руб.</figcaption></figure></a>
+		<a href="tovar.html" class="meow"><figure><img src="images/e129f2f7b476fba29df88a6d72d8d531.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Вечернее платье<br>от 5000 руб.</figcaption></figure></a>
+		<a href="tovar.html" class="meow"><figure><img src="images/32cba9f94c311c239c1988c4e830f773.jpg" height="400" class="kv1" alt=""><figcaption class="cap1">Халат домашний<br>от 2500 руб.</figcaption></figure></a>
+		</div>
+		
+</div>
+	
+	<p class="k"><a href="#top" id="btt" class="btt" title="Наверх"><img src="images/Group2.png" height="50" alt=""></a></p>
+	
+	<footer class="footer">
+		<div class="f1"><img src="images/logo_0e0be3f0b28a68c44ae78eb0e5e4398d.png" width="30" alt=""><p class="contact">https://vk.com/mesto_29</p></div>
+		<div class="f1"><img src="images/telegram_sxema.png" width="30" alt=""> <p class="contact">@mesto_29</p></div>
+		<div class="f1"><img src="images/374-3746904_send-us-an-email-send-us-an-email.png" width="30" alt=""> <p class="contact">mesto_29@yandex.ru</p></div>
+		<div class="f1"><img src="images/89665-taxi-and-icons-encapsulated-postscript-computer-black.png" width="30" alt=""> <p class="contact">г. Санкт-Петербург, <br>Ленинский пр-кт, д.89, <br>каб. 456, 457</p></div>
+	</footer>
+
+	
+</body>
+	
+</html>

@@ -1,0 +1,496 @@
+@charset "utf-8";
+/* CSS Document */
+.header{
+	background: #F2E3D0;
+	display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    padding-left: 90px;
+	padding-right: 90px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+}
+.logo{
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+}
+.menu{
+  list-style: none; 
+  margin: 0px; 
+  padding-right: 10px; 
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.ms {
+  text-decoration: none; 
+  color: #000000;
+  padding: 10px 10px;
+  text-align: center;
+  transition: 1s;
+  margin-right: 25px;
+  margin-left: 25px;
+  font-size: 24px;
+  font-family: "Book Antiqua";
+  display: flex;
+  cursor: pointer;
+}
+.ms:active {
+    color: #AFD0EF;
+}
+
+.ms:hover {
+    color: #95B4D2 ;
+}
+.wt{
+	color: #FFFFFF;
+    font-size: 32px;
+    font-family: "Book Antiqua";
+	position: relative; 
+	z-index: 1; 
+	padding-top: 293px;
+	padding-bottom: 390px;
+}
+.gl1 {
+    position: relative;
+    margin: 0 auto; 
+    background-color: rgba(0, 0, 0, 0.4); 
+	padding-left: 90px;
+	padding-right: 90px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+}
+.n{
+	display: flex;
+	justify-content: center;
+}
+.but {
+	background-color: #748CA3; 
+    color: white; 
+	font-size: 24px;
+    border: none;
+    border-radius: 50px; 
+    cursor: pointer; 
+	padding-top: 17px;
+	padding-bottom: 20px;
+	padding-right: 77px;
+	padding-left: 77px;
+	display: flex;
+	align-items: center;
+    margin: 0 auto;
+	transition: background-color 0.3s, transform 0.1s;
+}
+.but:hover {
+    background-color: #95B4D2; 
+}
+
+.but:active {
+    background-color: #AFD0EF; 
+    transform: scale(0.95); 
+}
+.background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("../images/66f159db8037559641fd8cd7d2de5b25.jpg"); 
+    background-size: cover; /* Масштабирование изображения для заполнения контейнера */
+    background-position: center; /* Центрирование изображения */
+    z-index: -1; /* Помещаем изображение на задний план */
+	opacity: 0.3;
+}
+
+.gl2 {
+    margin: auto; 
+    background-color: #FFFFFF; 
+	    padding-left: 90px;
+	padding-right: 90px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+}
+.gl3 {
+    background-color: #FFFFFF; 
+	    padding-left: 90px;
+	padding-right: 90px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+}
+.h2{
+	font-size: 32px;
+    font-family: "Book Antiqua";
+	margin-top: 51px;
+	margin-left: 30px;
+}
+.h22{
+	font-size: 32px;
+    font-family: "Book Antiqua";
+	margin-top: 86px;
+	display: flex;
+	justify-content: center;
+}
+.bt{
+	font-size: 24px;
+	font-family: "Book Antiqua";
+	margin-left: 30px;
+}
+.u{
+	display: inline-flex;
+	justify-content: space-evenly;
+
+}
+.q1{
+	margin-right: 100px;
+	padding-top: 148px;
+	display: flex;
+}
+.q2{
+	
+	padding-top: 83px;
+	padding-bottom: 371px;
+	display: flex;
+	margin-right: 100px;
+}
+.q3{
+	padding-top: 148px;
+	display: flex;
+	flex-wrap: wrap;
+}
+.imgg{
+	display: flex; 
+    justify-content: flex-end;
+	margin-right: 30px;
+}
+.img1{
+	border-radius: 30px;
+	max-height: 555px;
+	width: auto;
+	margin-right: 30px;
+}
+.hr1 {
+    
+    height: 4px; 
+    background-color: #748CA3; 
+	margin-top: 200px;
+}
+.form{
+	display: flex;
+	justify-content: flex-end;
+	flex-direction:column;
+	margin-top: 86px;
+	margin-left: 700px;
+	margin-right: 90px;
+	margin-bottom: 70px;
+	background-color:#F2E3D0;
+	padding-top: 30px;
+	padding-bottom: 50px;
+	padding-left: 40px;
+	padding-right: 40px;
+	border-radius: 30px;
+	min-width: 300px;
+}
+.otp{
+	background-color: #748CA3; 
+    color: white; 
+	font-size: 24px;
+    border: none;
+    border-radius: 50px; 
+    cursor: pointer; 
+	padding-top: 17px;
+	padding-bottom: 20px;
+	padding-right: 77px;
+	padding-left: 77px;
+	display: flex;
+    margin: 0 auto;
+	transition: background-color 0.3s, transform 0.1s;
+}
+.otp:hover {
+    background-color: #95B4D2; 
+}
+
+.otp:active {
+    background-color: #AFD0EF; 
+    transform: scale(0.95); /* Эффект сжатия при нажатии */
+}
+.pole{
+	border-color: #748CA3;
+	border-radius: 10px;
+	padding: 10px;
+}
+.footer{
+	background: #F2E3D0;
+	display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    padding-left: 90px;
+	padding-right: 90px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	margin-top: 100px;
+}
+.f1{
+	display: flex;
+    justify-content: space-between; 
+    align-items: center;
+}
+.contact{
+	padding-left: 10px;
+}
+.m1{
+	position: relative;
+    margin: 0 auto; 
+    padding-left: 90px;
+	padding-right: 90px;
+	margin-top: 50px;
+	padding-bottom: 20px;
+}
+.imm{
+	display:flex;
+	justify-content: space-evenly;
+	flex-wrap: wrap;
+	margin-top: 90px;
+}
+.mi{
+	border-radius: 30px;
+}
+.cap{
+	font-size: 24px;
+	font-family: "Book Antiqua";
+	margin-top: 10px;
+	padding: 0;
+	color: #000000;
+	transition: 0.3s;
+	display: flex;
+	justify-content: center;
+}
+.cap:active {
+    color: #AFD0EF;
+}
+
+.cap:hover {
+    color: #95B4D2 ;
+}
+.scc {
+    overflow-x: auto; /* Включаем горизонтальную прокрутку */
+    white-space: nowrap; 
+    background-color: #E6D7D7; 
+    padding: 20px; 
+	margin-top: 50px;
+}
+
+.im {
+    display: inline-block; /* Отображение изображений в одной строке */
+    margin-right: 10px; 
+}
+
+.pr {
+    width: 200px;
+	height: 200px;
+    border-radius: 5px;
+}
+.q4{
+	margin-top: 90px;
+	font-size: 24px;
+	display: flex;
+	justify-content: flex-start;
+}
+.m2{
+	position: relative;
+    margin: auto; 
+    background-color: #FFFFFF;
+	padding-left: 90px;
+	padding-right: 90px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+}
+.bt1{
+	font-size: 24px;
+	font-family: "Book Antiqua";
+	margin-left: 30px;
+}
+.k1{
+	position: relative;
+	max-width: 1080px;
+    margin: 0 auto; 
+    padding-left: 90px;
+	padding-right: 90px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+}
+.ki{
+	border-radius: 30px;
+	transition: 0.3s;
+}
+.ki:hover{
+	transform: scale(1.05); 
+}
+.kg{
+	display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px; 
+	margin-top: 90px;
+}
+.kv{
+	display: grid;
+    grid-template-columns: repeat(3, 1fr);
+	grid-template-rows: repeat(5, auto);
+    row-gap: 40px; 
+	column-gap: 30px;
+	margin-top: 90px;
+	justify-items: center;
+}
+.kv1{
+	border-radius: 30px;
+	transition: 0.3s;
+	opacity: 1;
+}
+.kv1:hover{
+	transform: scale(1.05);
+}
+.cap1{
+	font-size: 24px;
+	font-family: "Book Antiqua";
+	margin-top: 10px;
+	padding-bottom: 10px;
+	padding-top: 10px;
+	display: flex;
+	justify-content: center;
+	background-color: #E6D7D7;
+	border-radius: 10px;
+	transition: 0.3s;
+	cursor: pointer;
+}
+.cap1:hover{
+	background-color: #F9E7E7;
+}
+.cap1:active{
+	background-color: #FEF8F8;
+}
+.k{
+	display: flex;
+	justify-content: flex-end;
+	padding: 0;
+	margin-right: 90px;
+	margin-bottom: 0px;
+	margin-left: 0px;
+	margin-top: 50px;
+}
+.hr2{
+    border: none; 
+    height: 4px; 
+    background-color: #748CA3; 
+	margin-top: 20px;
+}
+.form1{
+	min-width: 300px;
+	padding-top: 0px;
+}
+.pole1{
+	border-color: #748CA3;
+	border-radius: 10px;
+	padding: 0px;
+	margin: 0px;
+}
+.lupa{
+	padding-top: 10px;
+	margin-left: 20px;
+	cursor: pointer;
+}
+.k{
+	border-color: #748CA3;
+	border-bottom-width: 2px;
+	border-radius: 10px;
+	padding: 0px;
+	margin: 0px;
+}
+.container1{
+	margin-top: 80px;
+}
+.container{
+	margin-top: 10px;
+}
+.btt{
+	margin-right: 90px;
+	margin-top: 20px;
+}
+#row1{
+	margin-left: 90px;
+	margin-right: 0px;
+	margin-top: 90px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	background-color:#F2E3D0;
+	min-width: 300px;
+	border-radius: 30px;
+}
+.form-select{
+	margin-left: 30px;
+	margin-top: 50px;
+	
+}
+.video{
+	border-radius: 30px;
+	margin-left: 0px;
+	margin-right: 0px;
+	margin-top: 90px;
+	margin-bottom: 20px;
+}
+#video{
+	margin-top: 90px;
+	margin-left: 200px;
+}
+#haha{
+    height: 4px; 
+    background-color: #748CA3; 
+	margin-top: 200px;
+}
+#hahaha{
+    height: 4px; 
+    background-color: #748CA3; 
+	margin-top: 90px;
+}
+#hihi{
+	margin-top: 90px;
+}
+#hihihi{
+	border-radius: 30px;
+	margin-left: 0px;
+	margin-right: 0px;
+	margin-top: 90px;
+	margin-bottom: 20px;
+}
+#hehe{
+	font-family: "Book Antiqua";	
+}
+#hehehe{
+	font-family: "Book Antiqua";	
+}
+#get_money{
+	background-color: #748CA3; 
+    color: white; 
+	font-size: 24px;
+    border: none;
+    border-radius: 50px; 
+    cursor: pointer; 
+	padding-top: 17px;
+	padding-bottom: 20px;
+	padding-right: 77px;
+	padding-left: 77px;
+    margin-top: 200px;
+	margin-left: 135px;
+	transition: background-color 0.3s, transform 0.1s;
+}
+#get_money:hover {
+    background-color: #95B4D2; 
+}
+
+#get_money:active {
+    background-color: #AFD0EF; 
+    transform: scale(0.95); /* Эффект сжатия при нажатии */
+}
+.meow{
+	text-decoration: none; 
+	cursor: pointer;
+	color: #000000;
+}
